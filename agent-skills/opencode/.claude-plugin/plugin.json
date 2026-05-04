@@ -1,0 +1,5 @@
+{
+  "name": "opencode",
+  "version": "0.1.0",
+  "description": "Run code reviews and second-opinion checks through the opencode CLI from Claude Code"
+}

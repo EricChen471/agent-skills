@@ -1,0 +1,24 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "agent-skills"
+  },
+  "metadata": {
+    "description": "Claude Code plugins that delegate second-opinion checks to the opencode and codex CLIs",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "opencode",
+      "source": "./agent-skills/opencode",
+      "description": "Run code reviews and second-opinion checks through the opencode CLI from Claude Code",
+      "version": "0.1.0"
+    },
+    {
+      "name": "codex-task",
+      "source": "./agent-skills/codex-task",
+      "description": "Use the codex CLI for task and content verification — second-opinion checks on plans, analyses, written content, research conclusions, and other non-code work",
+      "version": "0.1.0"
+    }
+  ]
+}

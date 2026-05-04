@@ -1,0 +1,5 @@
+{
+  "name": "codex-task",
+  "version": "0.1.0",
+  "description": "Use the codex CLI for task and content verification — second-opinion checks on plans, analyses, written content, research conclusions, and other non-code work"
+}
